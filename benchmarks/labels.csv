@@ -1,0 +1,384 @@
+query,dataset,label,reason
+Chinese instruction tuning data for a chat model,m-a-p/COIG-CQIA,2,Chinese instruction data
+Chinese instruction tuning data for a chat model,a-m-team/AM-DeepSeek-R1-0528-Distilled,1,Instruction data that is only partly Chinese
+Chinese instruction tuning data for a chat model,akoksal/muri-it-language-split,1,Instruction data that is only partly Chinese
+Chinese instruction tuning data for a chat model,BAAI/Infinity-Instruct,1,Instruction data that is only partly Chinese
+Chinese instruction tuning data for a chat model,bigscience/xP3mt,1,Instruction data that is only partly Chinese
+Chinese instruction tuning data for a chat model,lhpku20010120/Omni-Edu,1,Instruction data that is only partly Chinese
+Chinese instruction tuning data for a chat model,llamafactory/demo_data,1,Instruction data that is only partly Chinese
+Chinese instruction tuning data for a chat model,mikuhhn1239/novel-agent-sft-dataset,1,"Chinese, but for a narrow use"
+Chinese instruction tuning data for a chat model,openbmb/UltraData-SFT-2605,1,Instruction data that is only partly Chinese
+Chinese instruction tuning data for a chat model,openbmb/UltraData-SFT-Agent-2609,1,Instruction data that is only partly Chinese
+Chinese instruction tuning data for a chat model,OpenFormosa/barbet-long-context-sft,1,"Chinese, but for a narrow use"
+Chinese instruction tuning data for a chat model,0x-YuAN/fewshot-benchmark_cyber-gardener,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,0x-YuAN/repair-benchmark_cyber-gardener,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,agent-embassy/medmcqa-checked-answers-slice-1,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,AI4EPS/CEED,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,AlliteraryAlligator/BookReviewClaims,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,arvedo/librememo-v2-synth-factory,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,Battam/training-data-foundation,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,Bstar-regime/runC_t8_dat_8_labelled_parts,0,No description to judge from
+Chinese instruction tuning data for a chat model,cvssp/WavCaps,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,data-is-better-together/fineweb-c,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,DORI-SRKW/DORI-ONC,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,dronefreak/SPH-12-Lead-ECG,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,ebook2audiobook/E2A-Voices,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,fhudson96/TAPVid360-10k,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,fka/prompts.chat,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,geforcefan/dartscribe,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,HaloWang/rwkv-chat,0,No description to judge from
+Chinese instruction tuning data for a chat model,hongzhuyi/VDEBench,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,HuggingFaceH4/ultrachat_200k,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,InnovatorLab/Innovator-VL-Instruct-46M,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,InstaDeepAI/InstaNovo-FM,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,instruction-pretrain/general-instruction-augmented-corpora,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,masterofaudio2077/rottie-chat-moderation-en,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,mvp-lab/LLaVA-OneVision-1.5-Instruct-Data,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,NoeFlandre/PAMPA-Corpus,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,nvidia/Nemotron-SFT-Instruction-Following-Chat-v4,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,nvidia/OpenCodeInstruct,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,nyu-visionx/Cambrian-10M,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,open-llm-leaderboard-old/results,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,opencsg/chinese-fineweb-edu,0,"Chinese pretraining text, not instructions"
+Chinese instruction tuning data for a chat model,opencsg/Fineweb-Edu-Chinese-V2.1,0,"Chinese pretraining text, not instructions"
+Chinese instruction tuning data for a chat model,OSHDataset/oshd,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,probityai/agent-evidence-vectors,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,qualialabsAI/DuplexConv,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,qualialabsAI/SmoothConv,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,SALT-NLP/SWE-chat,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,saurabh1043/asset-probe-1136f60a,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,Skywork/SkyPile-150B,0,"Chinese pretraining text, not instructions"
+Chinese instruction tuning data for a chat model,tatsu-lab/alpaca,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,tatsu-lab/alpaca_eval,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,themohal/saraiki-assistant-sft,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,tlc4418/gold_labelled_gens,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,Truebees/AINPAINT,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,wenet-e2e/wenetspeech,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,xushawn/sf-searchtree-bt4,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,zjunlp/OceanCorpus,0,"Different task, topic or language"
+Chinese instruction tuning data for a chat model,zkniu/VoxCanvas,0,"Different task, topic or language"
+"Visual question answering on scanned documents, charts or infographics",ahmed-masry/ChartQA,2,Questions about document or chart images
+"Visual question answering on scanned documents, charts or infographics",allenai/pixmo-docs,2,Questions about document or chart images
+"Visual question answering on scanned documents, charts or infographics",AmazonScience/document-haystack,2,Questions about document or chart images
+"Visual question answering on scanned documents, charts or infographics",BUPT-Reasoning-Lab/FinMMDocR,2,Questions about document or chart images
+"Visual question answering on scanned documents, charts or infographics",ChartGalaxy/ChartGalaxy,2,Questions about document or chart images
+"Visual question answering on scanned documents, charts or infographics",Elliot-Data/pixmo_pixmo_docs,2,Questions about document or chart images
+"Visual question answering on scanned documents, charts or infographics",HuggingFaceM4/ChartQA,2,Questions about document or chart images
+"Visual question answering on scanned documents, charts or infographics",HuggingFaceM4/Docmatix,2,Questions about document or chart images
+"Visual question answering on scanned documents, charts or infographics",ibm-granite/ChartNet,2,Questions about document or chart images
+"Visual question answering on scanned documents, charts or infographics",lmms-lab-encoder/ChartQA,2,Questions about document or chart images
+"Visual question answering on scanned documents, charts or infographics",lmms-lab-encoder/DocVQA,2,Questions about document or chart images
+"Visual question answering on scanned documents, charts or infographics",Mike33/PolyChartQA,2,Questions about document or chart images
+"Visual question answering on scanned documents, charts or infographics",Oitaaa/GDP.pdf,2,Questions about document or chart images
+"Visual question answering on scanned documents, charts or infographics",princeton-nlp/CharXiv,2,Questions about document or chart images
+"Visual question answering on scanned documents, charts or infographics",amazon/ConfBench,1,"Related document, text or flowchart reading task"
+"Visual question answering on scanned documents, charts or infographics",Anonymous112233/FlowGen,1,"Related document, text or flowchart reading task"
+"Visual question answering on scanned documents, charts or infographics",AyoubChLin/Company-document-dataset-v2,1,"Related document, text or flowchart reading task"
+"Visual question answering on scanned documents, charts or infographics",D2I-CUHK-Shenzhen/FormStruct-Bench,1,"Related document, text or flowchart reading task"
+"Visual question answering on scanned documents, charts or infographics",databricks/officeqa,1,"Related document, text or flowchart reading task"
+"Visual question answering on scanned documents, charts or infographics",Eioss/CC-OCR-V2,1,"Related document, text or flowchart reading task"
+"Visual question answering on scanned documents, charts or infographics",jopan/FlowLearn,1,"Related document, text or flowchart reading task"
+"Visual question answering on scanned documents, charts or infographics",lmms-lab-encoder/textvqa,1,"Related document, text or flowchart reading task"
+"Visual question answering on scanned documents, charts or infographics",Samrachana-1/arch-math-multimodal-dataset,1,"Related document, text or flowchart reading task"
+"Visual question answering on scanned documents, charts or infographics",voidash/ocr-lake,1,"Related document, text or flowchart reading task"
+"Visual question answering on scanned documents, charts or infographics",amirkasaei/rebusbench,0,"Different task, topic or language"
+"Visual question answering on scanned documents, charts or infographics",ChongyanChen/VQAonline,0,"Different task, topic or language"
+"Visual question answering on scanned documents, charts or infographics",FreedomIntelligence/PubMedVision-RL,0,"Different task, topic or language"
+"Visual question answering on scanned documents, charts or infographics",g-k11/PaveBench,0,"Different task, topic or language"
+"Visual question answering on scanned documents, charts or infographics",hotpotqa/hotpot_qa,0,"Different task, topic or language"
+"Visual question answering on scanned documents, charts or infographics",idoco/PopVQA,0,"Different task, topic or language"
+"Visual question answering on scanned documents, charts or infographics",laurenssam/REST,0,"Different task, topic or language"
+"Visual question answering on scanned documents, charts or infographics",Lin-Chen/MMStar,0,"Different task, topic or language"
+"Visual question answering on scanned documents, charts or infographics",mandarjoshi/trivia_qa,0,"Different task, topic or language"
+"Visual question answering on scanned documents, charts or infographics",MathLLMs/MathVision,0,"Different task, topic or language"
+"Visual question answering on scanned documents, charts or infographics",MML-Group/PaveBench,0,"Different task, topic or language"
+"Visual question answering on scanned documents, charts or infographics",oking0197/DiCoBench,0,"Different task, topic or language"
+"Visual question answering on scanned documents, charts or infographics",OpenGVLab/OmniCorpus-CC,0,"Different task, topic or language"
+"Visual question answering on scanned documents, charts or infographics",OSU-AIoT-MLSys-Lab/SuperMemory-VQA,0,"Different task, topic or language"
+"Visual question answering on scanned documents, charts or infographics",Ran0/JieZi,0,"Different task, topic or language"
+"Visual question answering on scanned documents, charts or infographics",shiivamchauhan/voltaris-energy-corpus,0,"Different task, topic or language"
+Hindi speech recognition audio with transcripts,ai4bharat/IndicVoices,2,Hindi speech with transcripts
+Hindi speech recognition audio with transcripts,ARTPARK-IISc/Vaani,2,Hindi speech with transcripts
+Hindi speech recognition audio with transcripts,ARTPARK-IISc/Vaani-Benchmark-V1.0,2,Hindi speech with transcripts
+Hindi speech recognition audio with transcripts,disco-eth/WorldSpeech,2,Hindi speech with transcripts
+Hindi speech recognition audio with transcripts,fsicoli/common_voice_15_0,2,Hindi speech with transcripts
+Hindi speech recognition audio with transcripts,fsicoli/common_voice_17_0,2,Hindi speech with transcripts
+Hindi speech recognition audio with transcripts,fsicoli/common_voice_22_0,2,Hindi speech with transcripts
+Hindi speech recognition audio with transcripts,google/fleurs,2,Hindi speech with transcripts
+Hindi speech recognition audio with transcripts,kapturecx/bolAIndia,2,Hindi speech with transcripts
+Hindi speech recognition audio with transcripts,kapturecx/Vartalaap,2,Hindi speech with transcripts
+Hindi speech recognition audio with transcripts,rimrafadii/respin-iisc,2,Hindi speech with transcripts
+Hindi speech recognition audio with transcripts,sulabhkatiyar/sravaani-eval-suite-v1,2,Hindi speech with transcripts
+Hindi speech recognition audio with transcripts,sulabhkatiyar/sravaani-train-v1,2,Hindi speech with transcripts
+Hindi speech recognition audio with transcripts,adityapanda2608112/Panda-Voice-Dataset,1,"Has Hindi speech, but built for another purpose"
+Hindi speech recognition audio with transcripts,ai4bharat/indicvoices_r,1,"Has Hindi speech, but built for another purpose"
+Hindi speech recognition audio with transcripts,google/mseb_svq,1,"Has Hindi speech, but built for another purpose"
+Hindi speech recognition audio with transcripts,RidheshBhati/Indic-total-New-TTS-Merge,1,"Has Hindi speech, but built for another purpose"
+Hindi speech recognition audio with transcripts,S24131/synth-data-tts,1,"Has Hindi speech, but built for another purpose"
+Hindi speech recognition audio with transcripts,sarulab-speech/yodas2_sidon,1,"Has Hindi speech, but built for another purpose"
+Hindi speech recognition audio with transcripts,saurabh1043/asset-probe-1136f60a,1,"Has Hindi speech, but is not a ready-to-use set"
+Hindi speech recognition audio with transcripts,Shubhangi7/vartalaap-continuation,1,"Has Hindi speech, but built for another purpose"
+Hindi speech recognition audio with transcripts,sulabhkatiyar/sravaani-aug-codec-v1,1,"Has Hindi speech, but is not a ready-to-use set"
+Hindi speech recognition audio with transcripts,yeshh008/indic-azure-distill-speech,1,"Has Hindi speech, but built for another purpose"
+Hindi speech recognition audio with transcripts,ai4bharat/Rasa,0,"Different task, topic or language"
+Hindi speech recognition audio with transcripts,aranemini/central-kurdish-audiobook-raw,0,"Different task, topic or language"
+Hindi speech recognition audio with transcripts,barbelo-data-01/onboarding-coaching,0,"Different task, topic or language"
+Hindi speech recognition audio with transcripts,disco-eth/EuroSpeech-24kHz,0,"Different task, topic or language"
+Hindi speech recognition audio with transcripts,dtwg-ai/khmer-speech-gov,0,"Different task, topic or language"
+Hindi speech recognition audio with transcripts,fixie-ai/common_voice_17_0,0,No description to judge from
+Hindi speech recognition audio with transcripts,imdarriii/ky-podcast-dataset,0,"Different task, topic or language"
+Hindi speech recognition audio with transcripts,inesc-id/FalAR,0,"Different task, topic or language"
+Hindi speech recognition audio with transcripts,khursanirevo/dialogue-episodes,0,"Different task, topic or language"
+Hindi speech recognition audio with transcripts,lab260/Balalaika-SFT,0,"Different task, topic or language"
+Hindi speech recognition audio with transcripts,meldynamics/liepa-3,0,"Different task, topic or language"
+Hindi speech recognition audio with transcripts,Mihanh27/VietTTS-Quality,0,"Different task, topic or language"
+Hindi speech recognition audio with transcripts,multilingual-tts/open-bible,0,"Different task, topic or language"
+Hindi speech recognition audio with transcripts,Muncy/AudiobookRu,0,"Different task, topic or language"
+Hindi speech recognition audio with transcripts,nuhmanpk/mozhi-malayalam-speech,0,"Different task, topic or language"
+Hindi speech recognition audio with transcripts,Nukthean/krama-asr-khmer-corpus,0,"Different task, topic or language"
+Hindi speech recognition audio with transcripts,piyazon/uyghur-asr-clips,0,"Different task, topic or language"
+Hindi speech recognition audio with transcripts,Reza2kn/wiktionary-ipa-audio-en,0,"Different task, topic or language"
+Hindi speech recognition audio with transcripts,Salil-hiremath/indic-speech-gold-v2,0,No description to judge from
+Hindi speech recognition audio with transcripts,Salil-hiremath/indic-speech-rpca-100g,0,No description to judge from
+Hindi speech recognition audio with transcripts,saurabh1043/asset-probe-7c27a618,0,"Different task, topic or language"
+Hindi speech recognition audio with transcripts,shreeshacharya/Dhravani,0,"Different task, topic or language"
+Hindi speech recognition audio with transcripts,Sinoosoida/SpeechRu,0,"Different task, topic or language"
+Hindi speech recognition audio with transcripts,speechcolab/gigaspeech,0,"Different task, topic or language"
+Hindi speech recognition audio with transcripts,theusamaaslam/urdu-callsqa-clean,0,"Different task, topic or language"
+Hindi speech recognition audio with transcripts,twmht/tw-mandarin-hokkien-asr-corpus,0,"Different task, topic or language"
+Grade school math word problems with step-by-step solutions,meta-math/MetaMathQA,2,Grade school problems with worked solutions
+Grade school math word problems with step-by-step solutions,microsoft/orca-math-word-problems-200k,2,Grade school problems with worked solutions
+Grade school math word problems with step-by-step solutions,nvidia/OpenMathInstruct-2,2,"Worked solutions, partly built from grade school problems"
+Grade school math word problems with step-by-step solutions,openai/gsm8k,2,Grade school problems with worked solutions
+Grade school math word problems with step-by-step solutions,ChilleD/SVAMP,1,"Grade school problems, but short on worked solutions"
+Grade school math word problems with step-by-step solutions,deepmind/aqua_rat,1,Mixes grade school problems with other or harder math
+Grade school math word problems with step-by-step solutions,EleutherAI/asdiv,1,"Grade school problems, but short on worked solutions"
+Grade school math word problems with step-by-step solutions,ellamind/gsm8k-platinum-multilingual,1,"Grade school problems, mainly translated for testing"
+Grade school math word problems with step-by-step solutions,HAERAE-HUB/HRM8K,1,"Grade school problems, mainly translated for testing"
+Grade school math word problems with step-by-step solutions,juletxara/mgsm,1,"Grade school problems, mainly translated for testing"
+Grade school math word problems with step-by-step solutions,masakhane/afrimgsm,1,"Grade school problems, mainly translated for testing"
+Grade school math word problems with step-by-step solutions,peiyi9979/Math-Shepherd,1,Mixes grade school problems with other or harder math
+Grade school math word problems with step-by-step solutions,project-numina/NuminaMath-1.5,1,Mixes grade school problems with other or harder math
+Grade school math word problems with step-by-step solutions,project-numina/NuminaMath-CoT,1,Mixes grade school problems with other or harder math
+Grade school math word problems with step-by-step solutions,SynthLabsAI/Big-Math-RL-Verified,1,Mixes grade school problems with other or harder math
+Grade school math word problems with step-by-step solutions,AjitKumar-Bio/DeepMath,0,"Different task, topic or language"
+Grade school math word problems with step-by-step solutions,gavinlaw/signal-pressure-records,0,"Different task, topic or language"
+Grade school math word problems with step-by-step solutions,HuggingFaceH4/MATH-500,0,"Different task, topic or language"
+Grade school math word problems with step-by-step solutions,HuggingFaceTB/finemath,0,"Different task, topic or language"
+Grade school math word problems with step-by-step solutions,KbsdJames/Omni-MATH,0,"Different task, topic or language"
+Grade school math word problems with step-by-step solutions,kducohere/MC-Math-Rollouts,0,"Different task, topic or language"
+Grade school math word problems with step-by-step solutions,math-ai/AutoMathText,0,"Different task, topic or language"
+Grade school math word problems with step-by-step solutions,MathLLMs/MathVision,0,"Different task, topic or language"
+Grade school math word problems with step-by-step solutions,Maxwell-Jia/AIME_2024,0,"Different task, topic or language"
+Grade school math word problems with step-by-step solutions,nvidia/OpenMathReasoning,0,"Different task, topic or language"
+Grade school math word problems with step-by-step solutions,open-r1/OpenR1-Math-220k,0,"Different task, topic or language"
+Grade school math word problems with step-by-step solutions,opencompass/AIME2025,0,"Different task, topic or language"
+Grade school math word problems with step-by-step solutions,project-numina/olympiads,0,"Different task, topic or language"
+Grade school math word problems with step-by-step solutions,SevenAIGmbH/MATH-lighteval,0,"Different task, topic or language"
+English medical question answering datasets,agent-embassy/medmcqa-checked-answers-slice-1,2,English medical questions with answers
+English medical question answering datasets,FreedomIntelligence/medical-o1-reasoning-SFT,2,English medical questions with answers
+English medical question answering datasets,GBaker/MedQA-USMLE-4-options,2,English medical questions with answers
+English medical question answering datasets,openlifescienceai/medmcqa,2,English medical questions with answers
+English medical question answering datasets,OpenMed/Medical-Reasoning-SFT-GPT-OSS-120B-V2,2,English medical questions with answers
+English medical question answering datasets,qiaojin/PubMedQA,2,English medical questions with answers
+English medical question answering datasets,super-dainiu/MedicalAgentsBench,2,English medical questions with answers
+English medical question answering datasets,TsinghuaC3I/MedXpertQA,2,English medical questions with answers
+English medical question answering datasets,cais/mmlu,1,General exam that includes medical subjects
+English medical question answering datasets,FreedomIntelligence/PubMedVision-RL,1,"Medical questions, but about images or video"
+English medical question answering datasets,mlvbench-review/MedHorizon,1,"Medical questions, but about images or video"
+English medical question answering datasets,AI4Math/MathVista,0,"Different task, topic or language"
+English medical question answering datasets,akariasai/PopQA,0,"Different task, topic or language"
+English medical question answering datasets,allenai/ai2_arc,0,"Different task, topic or language"
+English medical question answering datasets,allenai/qasper,0,"Different task, topic or language"
+English medical question answering datasets,BeIR/scifact,0,"Different task, topic or language"
+English medical question answering datasets,BeIR/scifact-qrels,0,"Different task, topic or language"
+English medical question answering datasets,derek-thomas/ScienceQA,0,"Different task, topic or language"
+English medical question answering datasets,Erichuang777777/medical-bench-tw,0,Not in English
+English medical question answering datasets,facebook/belebele,0,"Different task, topic or language"
+English medical question answering datasets,Forithmus/MR-RATE,0,"Different task, topic or language"
+English medical question answering datasets,google-research-datasets/nq_open,0,"Different task, topic or language"
+English medical question answering datasets,MedRAG/pubmed,0,Medical text without questions and answers
+English medical question answering datasets,MedRAG/textbooks,0,Medical text without questions and answers
+English medical question answering datasets,MMMU/MMMU,0,"Different task, topic or language"
+English medical question answering datasets,MMMU/MMMU_Pro,0,"Different task, topic or language"
+English medical question answering datasets,nghiaump/ViOSCE,0,Not in English
+English medical question answering datasets,tau/commonsense_qa,0,"Different task, topic or language"
+English medical question answering datasets,truthfulqa/truthful_qa,0,"Different task, topic or language"
+English medical question answering datasets,WenhaoWang/VideoUFO,0,"Different task, topic or language"
+News article summarization with reference summaries in English,abisee/cnn_dailymail,2,English news articles with summaries
+News article summarization with reference summaries in English,ccdv/cnn_dailymail,2,English news articles with summaries
+News article summarization with reference summaries in English,csebuetnlp/xlsum,2,English news articles with summaries
+News article summarization with reference summaries in English,EdinburghNLP/xsum,2,English news articles with summaries
+News article summarization with reference summaries in English,mteb/summeval,1,"News summaries, built to evaluate metrics"
+News article summarization with reference summaries in English,aisbergpublicorganization/telegram-news-ua-dataset,0,"Different task, topic or language"
+News article summarization with reference summaries in English,aoiandroid/android-times-articles,0,"Different task, topic or language"
+News article summarization with reference summaries in English,ATH-MaaS/Marco_Longspeech,0,"Different task, topic or language"
+News article summarization with reference summaries in English,ccdv/arxiv-summarization,0,"Summarization, but not of news"
+News article summarization with reference summaries in English,ccdv/govreport-summarization,0,"Summarization, but not of news"
+News article summarization with reference summaries in English,ccdv/pubmed-summarization,0,"Summarization, but not of news"
+News article summarization with reference summaries in English,databricks/databricks-dolly-15k,0,"Different task, topic or language"
+News article summarization with reference summaries in English,deepmind/narrativeqa,0,"Different task, topic or language"
+News article summarization with reference summaries in English,dell-research-harvard/AmericanStories,0,"Different task, topic or language"
+News article summarization with reference summaries in English,docling-project/doclang-wikimedia,0,"Different task, topic or language"
+News article summarization with reference summaries in English,EhsanShahbazi/ParsTG-News,0,"Different task, topic or language"
+News article summarization with reference summaries in English,facebook/wiki_dpr,0,"Different task, topic or language"
+News article summarization with reference summaries in English,FiscalNote/billsum,0,"Summarization, but not of news"
+News article summarization with reference summaries in English,GEM/wiki_lingua,0,"Summarization, but not of news"
+News article summarization with reference summaries in English,hltcoe/megawika,0,"Different task, topic or language"
+News article summarization with reference summaries in English,HuggingFaceTB/smol-smoltalk,0,"Different task, topic or language"
+News article summarization with reference summaries in English,ibm-granite/ChartNet,0,"Different task, topic or language"
+News article summarization with reference summaries in English,knkarthick/dialogsum,0,"Summarization, but not of news"
+News article summarization with reference summaries in English,krishnateja95/ImageNet-Think,0,"Different task, topic or language"
+News article summarization with reference summaries in English,ksolovev/fine-news,0,"Different task, topic or language"
+News article summarization with reference summaries in English,laion/Scientific-Summaries,0,"Different task, topic or language"
+News article summarization with reference summaries in English,MERaLiON/Multitask-National-Speech-Corpus-v1,0,"Different task, topic or language"
+News article summarization with reference summaries in English,ruggsea/infini-news-corpus,0,"Different task, topic or language"
+News article summarization with reference summaries in English,zai-org/LongBench,0,"Different task, topic or language"
+News article summarization with reference summaries in English,Zihan1004/FNSPID,0,"Different task, topic or language"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,Anthropic/hh-rlhf,2,"Human preferences, MIT or Apache 2.0"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,lmarena-ai/arena-human-preference-55k,2,"Human preferences, MIT or Apache 2.0"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,arcee-ai/distilabel-intel-orca-dpo-pairs-binarized,1,"Right license, but AI-generated preferences"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,argilla/distilabel-capybara-dpo-7k-binarized,1,"Right license, but AI-generated preferences"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,argilla/distilabel-intel-orca-dpo-pairs,1,"Right license, but AI-generated preferences"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,argilla/ultrafeedback-binarized-preferences-cleaned,1,"Right license, but AI-generated preferences"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,argilla/ultrafeedback-binarized-preferences-cleaned-kto,1,"Right license, but AI-generated preferences"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,data-is-better-together/open-image-preferences-v1,1,"Human preferences and right license, but not about text answers"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,HuggingFaceH4/ultrafeedback_binarized,1,"Right license, but AI-generated preferences"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,openbmb/UltraFeedback,1,"Right license, but AI-generated preferences"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,Yqy6/Slides-Align,1,"Human preferences and right license, but not about text answers"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,aisa-group/PostTrainBench-Trajectories,0,"Different task, topic or language"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,allenai/Dolci-DPO-Model-Response-Pool,0,"Preference data, but the license does not match"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,allenai/multipref,0,"Preference data, but the license does not match"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,allenai/reward-bench,0,"Preference data, but the license does not match"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,allenai/reward-bench-2,0,"Preference data, but the license does not match"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,allenai/reward-bench-results,0,"Different task, topic or language"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,Autonomous-Scientific-Agents/requests,0,No description to judge from
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,davidheineman/tiny-rl-refined-tasks-v5,0,"Different task, topic or language"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,harborframework/harbor-datasets,0,No description to judge from
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,Hashir621/parsebench2-viewer,0,"Different task, topic or language"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,Hermeneia/AD4Edu-keyframes,0,"Different task, topic or language"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,hf-benchmarks/transformers,0,No description to judge from
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,HuggingFaceH4/stack-exchange-preferences,0,"Preference data, but the license does not match"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,HuggingFaceTB/smol-smoltalk,0,"Different task, topic or language"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,HuggingFaceTB/smoltalk2,0,"Preference data, but the license does not match"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,liumindmind/Fable-Kawaii-3D-ThreeJS,0,"Different task, topic or language"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,lmarena-ai/arena-human-preference-140k,0,"Preference data, but the license does not match"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,lmsys/mt_bench_human_judgments,0,"Preference data, but the license does not match"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,MC7ever/hf-training-corpus,0,"Different task, topic or language"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,multimodalart/lora-fusing-preferences,0,No description to judge from
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,music-arena/music-arena-dataset,0,"Preference data, but the license does not match"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,newfacade/LeetCodeDataset,0,"Different task, topic or language"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,nvidia/Aegis-AI-Content-Safety-Dataset-2.0,0,"Different task, topic or language"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,nvidia/HelpSteer2,0,"Preference data, but the license does not match"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,nvidia/HelpSteer3,0,"Preference data, but the license does not match"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,opencompass/anah,0,"Different task, topic or language"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,PKU-Alignment/PKU-SafeRLHF,0,"Preference data, but the license does not match"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,prasaduser/webtoepub-library,0,"Different task, topic or language"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,presencesw/open-images,0,"Different task, topic or language"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,qihoo360/Light-R1-SFTData,0,"Different task, topic or language"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,Rapidata/text-to-image-human-feedback-benchmark,0,"Preference data, but the license does not match"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,ray0rf1re/AO3-2020,0,"Different task, topic or language"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,rethinklab/Bench2Drive-Full,0,No description to judge from
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,rl-llm-wiki/knowledge-base,0,"Different task, topic or language"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,RoboArena/DataDump_07-17-2026,0,"Different task, topic or language"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,RQ-RSI/Rpent,0,No description to judge from
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,ShareGPTVideo/train_video_and_instruction,0,"Different task, topic or language"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,teetone/RoboReward,0,"Different task, topic or language"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,TIGER-Lab/AceCode-87K,0,"Different task, topic or language"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,vamsikrishnasettaboom/ramanv-setica-wave5-megascale,0,"Different task, topic or language"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,vsevolodpl/REPID,0,"Different task, topic or language"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,Youmiel/FreePD-Data,0,"Different task, topic or language"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,yw3325/CT-RATE-AB,0,"Different task, topic or language"
+Human preference data for DPO or RLHF with an MIT or Apache 2.0 license,ZhixuLi/LIBERO-PeRM,0,"Different task, topic or language"
+Instruction-response pairs for training a Python code generation model,bigcode/self-oss-instruct-sc2-exec-filter-50k,2,"Python coding tasks paired with solutions, for training"
+Instruction-response pairs for training a Python code generation model,iamtarun/python_code_instructions_18k_alpaca,2,"Python coding tasks paired with solutions, for training"
+Instruction-response pairs for training a Python code generation model,KodCode/KodCode-V1-SFT-4o,2,"Coding tasks paired with solutions, for training"
+Instruction-response pairs for training a Python code generation model,KodCode/KodCode-V1-SFT-R1,2,"Coding tasks paired with solutions, for training"
+Instruction-response pairs for training a Python code generation model,newfacade/LeetCodeDataset,2,"Python coding tasks paired with solutions, for training"
+Instruction-response pairs for training a Python code generation model,nvidia/OpenCodeInstruct,2,"Python coding tasks paired with solutions, for training"
+Instruction-response pairs for training a Python code generation model,nvidia/OpenCodeReasoning,2,"Python coding tasks paired with solutions, for training"
+Instruction-response pairs for training a Python code generation model,OpenCoder-LLM/opc-sft-stage2,2,"Python coding tasks paired with solutions, for training"
+Instruction-response pairs for training a Python code generation model,BAAI/TACO,1,Python problems or captioned code that need converting
+Instruction-response pairs for training a Python code generation model,codeparrot/apps,1,Python problems or captioned code that need converting
+Instruction-response pairs for training a Python code generation model,ise-uiuc/Magicoder-Evol-Instruct-110K,1,Code instructions in several languages
+Instruction-response pairs for training a Python code generation model,ise-uiuc/Magicoder-OSS-Instruct-75K,1,Code instructions in several languages
+Instruction-response pairs for training a Python code generation model,m-a-p/CodeFeedback-Filtered-Instruction,1,Code instructions in several languages
+Instruction-response pairs for training a Python code generation model,Monster-Code/Pytorch-Code-6K,1,Python problems or captioned code that need converting
+Instruction-response pairs for training a Python code generation model,nickrosh/Evol-Instruct-Code-80k-v1,1,Code instructions in several languages
+Instruction-response pairs for training a Python code generation model,nvidia/AceReason-1.1-SFT,1,Code instructions in several languages
+Instruction-response pairs for training a Python code generation model,nvidia/OpenCodeReasoning-2,1,Code instructions in several languages
+Instruction-response pairs for training a Python code generation model,OpenCoder-LLM/opc-sft-stage1,1,Code instructions in several languages
+Instruction-response pairs for training a Python code generation model,sahil2801/CodeAlpaca-20k,1,Code instructions in several languages
+Instruction-response pairs for training a Python code generation model,2kxx/ProxyGenBench,0,"Different task, topic or language"
+Instruction-response pairs for training a Python code generation model,allenai/Dolci-DPO-Model-Response-Pool,0,"Different task, topic or language"
+Instruction-response pairs for training a Python code generation model,allenai/tulu-3-sft-personas-instruction-following,0,"Different task, topic or language"
+Instruction-response pairs for training a Python code generation model,BAAI/Infinity-Instruct,0,"Different task, topic or language"
+Instruction-response pairs for training a Python code generation model,bigcode/bigcodebench,0,"Different task, topic or language"
+Instruction-response pairs for training a Python code generation model,bigcode/the-stack-smol,0,"Different task, topic or language"
+Instruction-response pairs for training a Python code generation model,camel-ai/physics,0,"Different task, topic or language"
+Instruction-response pairs for training a Python code generation model,harness-hub/traj2envs-rl,0,"Different task, topic or language"
+Instruction-response pairs for training a Python code generation model,iNeil77/embed-data,0,"Different task, topic or language"
+Instruction-response pairs for training a Python code generation model,instruction-pretrain/general-instruction-augmented-corpora,0,"Different task, topic or language"
+Instruction-response pairs for training a Python code generation model,kpoc/FDM-gcodes,0,"Different task, topic or language"
+Instruction-response pairs for training a Python code generation model,Lego-X/LegoFlow-SWE,0,"Different task, topic or language"
+Instruction-response pairs for training a Python code generation model,Lolita67/math-code-en,0,"Different task, topic or language"
+Instruction-response pairs for training a Python code generation model,nebius/SWE-rebench-openhands-trajectories,0,"Different task, topic or language"
+Instruction-response pairs for training a Python code generation model,nebius/SWE-rebench-V2-PRs,0,"Different task, topic or language"
+Instruction-response pairs for training a Python code generation model,NTU-NLP-sg/xCodeEval,0,"Different task, topic or language"
+Instruction-response pairs for training a Python code generation model,nvidia/Open-SWE-Traces,0,"Different task, topic or language"
+Instruction-response pairs for training a Python code generation model,nvidia/OpenMathInstruct-2,0,"Different task, topic or language"
+Instruction-response pairs for training a Python code generation model,openbmb/UltraData-SFT-2605,0,"Different task, topic or language"
+Instruction-response pairs for training a Python code generation model,OpenCoder-LLM/opc-annealing-corpus,0,"Different task, topic or language"
+Instruction-response pairs for training a Python code generation model,OpenCoder-LLM/opc-fineweb-code-corpus,0,"Different task, topic or language"
+Instruction-response pairs for training a Python code generation model,SWE-bench/SWE-smith-trajectories,0,"Different task, topic or language"
+Instruction-response pairs for training a Python code generation model,tatsu-lab/alpaca,0,"Different task, topic or language"
+Instruction-response pairs for training a Python code generation model,tatsu-lab/alpaca_eval,0,"Different task, topic or language"
+Instruction-response pairs for training a Python code generation model,TIGER-Lab/AceCode-87K,0,"Different task, topic or language"
+Instruction-response pairs for training a Python code generation model,vamsikrishnasettaboom/ramanv-setica-wave5-megascale,0,"Different task, topic or language"
+Instruction-response pairs for training a Python code generation model,vamsikrishnasettaboom/ramanv-setica-wave6-rl-uncap,0,"Different task, topic or language"
+Instruction-response pairs for training a Python code generation model,zjunlp/OceanCorpus,0,"Different task, topic or language"
+English review sentiment classification,cornell-movie-review-data/rotten_tomatoes,2,English reviews with sentiment labels
+English review sentiment classification,SetFit/sst5,2,English reviews with sentiment labels
+English review sentiment classification,stanfordnlp/imdb,2,English reviews with sentiment labels
+English review sentiment classification,stanfordnlp/sst2,2,English reviews with sentiment labels
+English review sentiment classification,Yelp/yelp_review_full,2,English reviews with sentiment labels
+English review sentiment classification,McAuley-Lab/Amazon-Reviews-2023,1,Reviews with ratings that could become labels
+English review sentiment classification,recommender-system/steam-review-and-bundle-dataset,1,Reviews with ratings that could become labels
+English review sentiment classification,cardiffnlp/tweet_eval,0,"Sentiment or emotion, but not reviews"
+English review sentiment classification,dair-ai/emotion,0,"Sentiment or emotion, but not reviews"
+English review sentiment classification,DDSC/lcc,0,"Different task, topic or language"
+English review sentiment classification,google-research-datasets/go_emotions,0,"Sentiment or emotion, but not reviews"
+English review sentiment classification,google/civil_comments,0,"Different task, topic or language"
+English review sentiment classification,greekflix/movies,0,"Different task, topic or language"
+English review sentiment classification,hhieupt/sentfin-fiqa-absa,0,"Sentiment or emotion, but not reviews"
+English review sentiment classification,Jiaxuannn/LLM-as-Reviewer,0,"Different task, topic or language"
+English review sentiment classification,masterofaudio2077/rottie-chat-moderation-en,0,"Different task, topic or language"
+English review sentiment classification,mteb/BrazilianToxicTweetsClassification,0,"Different task, topic or language"
+English review sentiment classification,nielsr/iclr-2027-reviews,0,"Different task, topic or language"
+English review sentiment classification,papercopilot/openreview,0,"Different task, topic or language"
+English review sentiment classification,stanfordnlp/snli,0,"Different task, topic or language"
+English review sentiment classification,ucberkeley-dlab/measuring-hate-speech,0,"Different task, topic or language"
+English review sentiment classification,zeroshot/twitter-financial-news-sentiment,0,"Sentiment or emotion, but not reviews"
+English review sentiment classification,Zihan1004/FNSPID,0,"Different task, topic or language"
+Text-to-SQL datasets with natural language questions and SQL queries,b-mc2/sql-create-context,2,Questions paired with SQL queries
+Text-to-SQL datasets with natural language questions and SQL queries,birdsql/bird_mini_dev,2,Questions paired with SQL queries
+Text-to-SQL datasets with natural language questions and SQL queries,birdsql/bird_sql_dev_20251106,2,Questions paired with SQL queries
+Text-to-SQL datasets with natural language questions and SQL queries,xlangai/spider,2,Questions paired with SQL queries
+Text-to-SQL datasets with natural language questions and SQL queries,akariasai/PopQA,0,"Different task, topic or language"
+Text-to-SQL datasets with natural language questions and SQL queries,allenai/qasper,0,"Different task, topic or language"
+Text-to-SQL datasets with natural language questions and SQL queries,allenai/sciq,0,"Different task, topic or language"
+Text-to-SQL datasets with natural language questions and SQL queries,allenai/wildjailbreak,0,"Different task, topic or language"
+Text-to-SQL datasets with natural language questions and SQL queries,berg-embed/recursive-v6,0,"Different task, topic or language"
+Text-to-SQL datasets with natural language questions and SQL queries,DAComp/dacomp-de,0,"Different task, topic or language"
+Text-to-SQL datasets with natural language questions and SQL queries,DAComp/dacomp-de-zh,0,"Different task, topic or language"
+Text-to-SQL datasets with natural language questions and SQL queries,do-me/Flickr-Geo,0,"Different task, topic or language"
+Text-to-SQL datasets with natural language questions and SQL queries,google-research-datasets/cfq,0,"Different task, topic or language"
+Text-to-SQL datasets with natural language questions and SQL queries,google-research-datasets/natural_questions,0,"Different task, topic or language"
+Text-to-SQL datasets with natural language questions and SQL queries,google-research-datasets/nq_open,0,"Different task, topic or language"
+Text-to-SQL datasets with natural language questions and SQL queries,google/boolq,0,"Different task, topic or language"
+Text-to-SQL datasets with natural language questions and SQL queries,hotpotqa/hotpot_qa,0,"Different task, topic or language"
+Text-to-SQL datasets with natural language questions and SQL queries,jordangong/the-stack-v2-smollm3,0,"Different task, topic or language"
+Text-to-SQL datasets with natural language questions and SQL queries,microsoft/ms_marco,0,"Different task, topic or language"
+Text-to-SQL datasets with natural language questions and SQL queries,microsoft/Updesh_beta,0,"Different task, topic or language"
+Text-to-SQL datasets with natural language questions and SQL queries,retarget/retarget_full,0,"Different task, topic or language"
+Text-to-SQL datasets with natural language questions and SQL queries,stanfordnlp/web_questions,0,"Different task, topic or language"

@@ -1,0 +1,171 @@
+{
+  "metric": "NDCG@5",
+  "date": "2026-12-29",
+  "llm": "glm-5.3-flash",
+  "runs_per_query": 1,
+  "queries": [
+    {
+      "name": "Chinese instructions",
+      "query": "Chinese instruction tuning data for a chat model",
+      "ndcg": {
+        "Dense": 0.3031,
+        "BM25": 0.2345,
+        "Hybrid": 0.1275,
+        "AgenticDS": 1.0
+      },
+      "agent_top_5": [
+        "m-a-p/COIG-CQIA",
+        "BAAI/Infinity-Instruct",
+        "openbmb/UltraData-SFT-2605",
+        "lhpku20010120/Omni-Edu",
+        "bigscience/xP3mt"
+      ]
+    },
+    {
+      "name": "Document and chart questions",
+      "query": "Visual question answering on scanned documents, charts or infographics",
+      "ndcg": {
+        "Dense": 0.4469,
+        "BM25": 0.7739,
+        "Hybrid": 0.7227,
+        "AgenticDS": 1.0
+      },
+      "agent_top_5": [
+        "HuggingFaceM4/Docmatix",
+        "Mike33/PolyChartQA",
+        "ChartGalaxy/ChartGalaxy",
+        "princeton-nlp/CharXiv",
+        "AmazonScience/document-haystack"
+      ]
+    },
+    {
+      "name": "Hindi speech",
+      "query": "Hindi speech recognition audio with transcripts",
+      "ndcg": {
+        "Dense": 0.3156,
+        "BM25": 0.214,
+        "Hybrid": 0.3392,
+        "AgenticDS": 0.8869
+      },
+      "agent_top_5": [
+        "fsicoli/common_voice_17_0",
+        "ARTPARK-IISc/Vaani-Benchmark-V1.0",
+        "ai4bharat/indicvoices_r",
+        "fsicoli/common_voice_15_0",
+        "disco-eth/WorldSpeech"
+      ]
+    },
+    {
+      "name": "Grade school math",
+      "query": "Grade school math word problems with step-by-step solutions",
+      "ndcg": {
+        "Dense": 0.6681,
+        "BM25": 0.6681,
+        "Hybrid": 0.7075,
+        "AgenticDS": 0.792
+      },
+      "agent_top_5": [
+        "openai/gsm8k",
+        "nvidia/OpenMathInstruct-2",
+        "meta-math/MetaMathQA"
+      ]
+    },
+    {
+      "name": "Medical questions",
+      "query": "English medical question answering datasets",
+      "ndcg": {
+        "Dense": 1.0,
+        "BM25": 0.5969,
+        "Hybrid": 0.6844,
+        "AgenticDS": 1.0
+      },
+      "agent_top_5": [
+        "openlifescienceai/medmcqa",
+        "GBaker/MedQA-USMLE-4-options",
+        "qiaojin/PubMedQA",
+        "super-dainiu/MedicalAgentsBench",
+        "TsinghuaC3I/MedXpertQA"
+      ]
+    },
+    {
+      "name": "News summaries",
+      "query": "News article summarization with reference summaries in English",
+      "ndcg": {
+        "Dense": 0.7176,
+        "BM25": 0.6681,
+        "Hybrid": 0.792,
+        "AgenticDS": 0.9521
+      },
+      "agent_top_5": [
+        "ccdv/cnn_dailymail",
+        "abisee/cnn_dailymail",
+        "EdinburghNLP/xsum",
+        "csebuetnlp/xlsum"
+      ]
+    },
+    {
+      "name": "Preference data, open license",
+      "query": "Human preference data for DPO or RLHF with an MIT or Apache 2.0 license",
+      "ndcg": {
+        "Dense": 0.0623,
+        "BM25": 0.5636,
+        "Hybrid": 0.4284,
+        "AgenticDS": 0.8684
+      },
+      "agent_top_5": [
+        "Anthropic/hh-rlhf",
+        "lmarena-ai/arena-human-preference-55k",
+        "argilla/ultrafeedback-binarized-preferences-cleaned-kto"
+      ]
+    },
+    {
+      "name": "Python code instructions",
+      "query": "Instruction-response pairs for training a Python code generation model",
+      "ndcg": {
+        "Dense": 0.2409,
+        "BM25": 0.3829,
+        "Hybrid": 0.3333,
+        "AgenticDS": 1.0
+      },
+      "agent_top_5": [
+        "bigcode/self-oss-instruct-sc2-exec-filter-50k",
+        "nvidia/OpenCodeInstruct",
+        "iamtarun/python_code_instructions_18k_alpaca",
+        "KodCode/KodCode-V1-SFT-R1",
+        "KodCode/KodCode-V1-SFT-4o"
+      ]
+    },
+    {
+      "name": "Review sentiment",
+      "query": "English review sentiment classification",
+      "ndcg": {
+        "Dense": 0.8688,
+        "BM25": 0.7227,
+        "Hybrid": 0.8539,
+        "AgenticDS": 0.8688
+      },
+      "agent_top_5": [
+        "stanfordnlp/imdb",
+        "stanfordnlp/sst2",
+        "Yelp/yelp_review_full",
+        "cornell-movie-review-data/rotten_tomatoes"
+      ]
+    },
+    {
+      "name": "Text-to-SQL",
+      "query": "Text-to-SQL datasets with natural language questions and SQL queries",
+      "ndcg": {
+        "Dense": 0.3904,
+        "BM25": 1.0,
+        "Hybrid": 0.7366,
+        "AgenticDS": 1.0
+      },
+      "agent_top_5": [
+        "xlangai/spider",
+        "b-mc2/sql-create-context",
+        "birdsql/bird_mini_dev",
+        "birdsql/bird_sql_dev_20251106"
+      ]
+    }
+  ]
+}

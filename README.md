@@ -43,6 +43,32 @@ UNVERIFIED (1)
 The full record is in [docs/example_search.json](docs/example_search.json). Results vary a little
 between runs because an LLM does the planning and checking.
 
+## Benchmark
+
+![Benchmark scores for AgenticDS and three plain search methods](docs/images/benchmark.svg)
+
+| Method | NDCG@5 | Average time per search |
+|---|---|---|
+| **AgenticDS** | **0.94** | 8.2 s |
+| BM25 | 0.58 | 0.01 s |
+| Hybrid (dense and BM25) | 0.57 | 0.02 s |
+| Dense | 0.50 | 0.01 s |
+
+AgenticDS beat hybrid search on all 10 queries. It beat BM25 on 9 and tied on 1.
+
+**Read these scores as early evidence, not proof:**
+
+- **The labels were suggested by AI.** They come from dataset names, tags and descriptions. A person
+  has approved 4 of the 383 and has not checked the rest. The AI labels and the AI agent may share
+  the same mistakes.
+- **Those 4 labels favor the agent.** They cover datasets that only the agent found, and were added
+  after its run. Before that, its score was 0.89.
+- **The test is small:** 10 queries, one agent run each, using GLM-5.3 Flash. Scores can change
+  between runs.
+
+Every label and its reason is in [benchmarks/labels.csv](benchmarks/labels.csv). The scores and the
+agent's top 5 are in [docs/benchmark_results.json](docs/benchmark_results.json).
+
 ## Setup
 
 You need Python 3.10 or newer and an API key for any OpenAI-compatible LLM.
@@ -122,16 +148,16 @@ agenticds/
   llm/            API client with validation and retries
   retrieval/      dense, sparse, graph, fusion, constraints, executor
   evaluation/     metrics and benchmark
-benchmarks/       labeled queries
+benchmarks/       10 labeled queries, and labels.csv with the reason for each label
 data/             5,000 dataset records and their FAISS index
-docs/             images, the example run, and the script that draws the images
+docs/             images, the example run, benchmark scores, and the script that draws the images
 tests/
 ```
 
 ## Limits
 
-- The benchmark has only one query and its labels need review, so there is no evidence yet that
-  the agent beats plain hybrid search.
+- The benchmark is small and most of its labels have not been checked by a person. See
+  [Benchmark](#benchmark).
 - The Critic reads metadata only. It does not open the datasets, so check a dataset and its
   license yourself before using it.
 - The paper's graph also covers models, papers and collections. This one does not.

@@ -1,0 +1,27 @@
+{
+  "query": "Text-to-SQL datasets with natural language questions and SQL queries",
+  "ground_truth": {
+    "b-mc2/sql-create-context": 2,
+    "birdsql/bird_mini_dev": 2,
+    "birdsql/bird_sql_dev_20251106": 2,
+    "xlangai/spider": 2,
+    "akariasai/PopQA": 0,
+    "allenai/qasper": 0,
+    "allenai/sciq": 0,
+    "allenai/wildjailbreak": 0,
+    "berg-embed/recursive-v6": 0,
+    "DAComp/dacomp-de": 0,
+    "DAComp/dacomp-de-zh": 0,
+    "do-me/Flickr-Geo": 0,
+    "google-research-datasets/cfq": 0,
+    "google-research-datasets/natural_questions": 0,
+    "google-research-datasets/nq_open": 0,
+    "google/boolq": 0,
+    "hotpotqa/hotpot_qa": 0,
+    "jordangong/the-stack-v2-smollm3": 0,
+    "microsoft/ms_marco": 0,
+    "microsoft/Updesh_beta": 0,
+    "retarget/retarget_full": 0,
+    "stanfordnlp/web_questions": 0
+  }
+}

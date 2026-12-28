@@ -1,0 +1,28 @@
+{
+  "query": "English review sentiment classification",
+  "ground_truth": {
+    "cornell-movie-review-data/rotten_tomatoes": 2,
+    "SetFit/sst5": 2,
+    "stanfordnlp/imdb": 2,
+    "stanfordnlp/sst2": 2,
+    "Yelp/yelp_review_full": 2,
+    "McAuley-Lab/Amazon-Reviews-2023": 1,
+    "recommender-system/steam-review-and-bundle-dataset": 1,
+    "cardiffnlp/tweet_eval": 0,
+    "dair-ai/emotion": 0,
+    "DDSC/lcc": 0,
+    "google-research-datasets/go_emotions": 0,
+    "google/civil_comments": 0,
+    "greekflix/movies": 0,
+    "hhieupt/sentfin-fiqa-absa": 0,
+    "Jiaxuannn/LLM-as-Reviewer": 0,
+    "masterofaudio2077/rottie-chat-moderation-en": 0,
+    "mteb/BrazilianToxicTweetsClassification": 0,
+    "nielsr/iclr-2027-reviews": 0,
+    "papercopilot/openreview": 0,
+    "stanfordnlp/snli": 0,
+    "ucberkeley-dlab/measuring-hate-speech": 0,
+    "zeroshot/twitter-financial-news-sentiment": 0,
+    "Zihan1004/FNSPID": 0
+  }
+}

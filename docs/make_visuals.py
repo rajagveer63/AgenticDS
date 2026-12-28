@@ -1,11 +1,11 @@
-"""Draw the README images. The results chart is drawn from docs/example_search.json."""
+"""Draw the README images from docs/example_search.json and docs/benchmark_results.json."""
 
 import json
 from html import escape
 from pathlib import Path
 
 DOCS = Path(__file__).parent
-INK, MUTED, LINE, BLUE = "#191919", "#666666", "#d9d9d9", "#257de0"
+INK, MUTED, LINE, BLUE, GRAY = "#191919", "#666666", "#d9d9d9", "#257de0", "#8a8a8a"
 STATUS = {
     "accepted": ("#0aac23", "✓", "Accepted"),
     "unverified": ("#fbb315", "?", "Unverified"),
@@ -120,6 +120,54 @@ def results():
     save("example-results.svg", 980, y + 14, "Critic scores for one example search", parts)
 
 
+def benchmark():
+    queries = json.loads((DOCS / "benchmark_results.json").read_text(encoding="utf-8"))["queries"]
+    means = {m: sum(q["ndcg"][m] for q in queries) / len(queries) for m in queries[0]["ndcg"]}
+    left, scale = 270, 600
+
+    parts = [
+        text(32, 42, "AgenticDS ranks better datasets in the top 5", 21, weight=600),
+        text(32, 66, f"NDCG@5 averaged over {len(queries)} queries. 1.0 is a perfect top 5.", 14, MUTED),
+    ]
+    y = 88
+    for method, mean in sorted(means.items(), key=lambda m: -m[1]):
+        color, weight = (BLUE, 600) if method == "AgenticDS" else (GRAY, 400)
+        w = mean * scale
+        parts.append(text(left - 14, y + 15, method, 14, weight=weight, anchor="end"))
+        parts.append(
+            f'<path d="M{left} {y}h{w - 4:.1f}a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-{w - 4:.1f}z" '
+            f'fill="{color}"/>'
+        )
+        parts.append(text(round(left + w + 8, 1), y + 15, f"{mean:.2f}", 14, weight=weight))
+        y += 30
+
+    y += 34
+    parts.append(text(32, y, "Each query: AgenticDS compared with hybrid search", 17, weight=600))
+    y += 26
+    for x, color, label in [(40, BLUE, "AgenticDS"), (150, GRAY, "Hybrid search")]:
+        parts.append(f'<circle cx="{x}" cy="{y - 5}" r="6" fill="{color}"/>')
+        parts.append(text(x + 14, y, label, 14))
+    top = y + 22
+    bottom = top + 30 * len(queries)
+    for tick in (0, 0.25, 0.5, 0.75, 1):
+        x = left + tick * scale
+        parts.append(f'<path d="M{x} {top}V{bottom}" stroke="{LINE}"/>')
+        parts.append(text(x, bottom + 20, f"{tick:g}", 13, MUTED, anchor="middle"))
+    for i, q in enumerate(sorted(queries, key=lambda q: -q["ndcg"]["AgenticDS"])):
+        y = top + 15 + 30 * i
+        agent, hybrid = (left + q["ndcg"][m] * scale for m in ("AgenticDS", "Hybrid"))
+        parts.append(text(left - 14, y + 5, q["name"], 14, anchor="end"))
+        parts.append(f'<path d="M{hybrid:.1f} {y}H{agent:.1f}" stroke="#bdbdbd" stroke-width="2"/>')
+        for x, color in [(hybrid, GRAY), (agent, BLUE)]:
+            parts.append(
+                f'<circle cx="{x:.1f}" cy="{y}" r="7" fill="{color}" stroke="#ffffff" stroke-width="2"/>'
+            )
+    note = "Labels suggested by AI, most not checked by a person. One agent run per query."
+    parts.append(text(32, bottom + 52, note, 13, MUTED))
+    save("benchmark.svg", 960, bottom + 72, "NDCG@5 for AgenticDS, BM25, hybrid and dense search", parts)
+
+
 if __name__ == "__main__":
     architecture()
     results()
+    benchmark()
