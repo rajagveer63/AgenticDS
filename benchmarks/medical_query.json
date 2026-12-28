@@ -1,0 +1,52 @@
+{
+  "query": "English medical question answering datasets",
+  "ground_truth": {
+    "FreedomIntelligence/PubMedVision-RL": 2,
+    "GBaker/MedQA-USMLE-4-options": 1,
+    "MedRAG/textbooks": 2,
+    "TsinghuaC3I/MedXpertQA": 1,
+    "google-research-datasets/nq_open": 0,
+    "openlifescienceai/medmcqa": 0,
+    "qiaojin/PubMedQA": 0,
+    "super-dainiu/MedicalAgentsBench": 0
+  },
+  "outputs": {
+    "FAISS": {
+      "ids": [
+        "super-dainiu/MedicalAgentsBench",
+        "GBaker/MedQA-USMLE-4-options",
+        "TsinghuaC3I/MedXpertQA",
+        "openlifescienceai/medmcqa",
+        "qiaojin/PubMedQA"
+      ],
+      "latency": 0.06250492000071972
+    },
+    "BM25": {
+      "ids": [
+        "super-dainiu/MedicalAgentsBench",
+        "TsinghuaC3I/MedXpertQA",
+        "MedRAG/textbooks",
+        "google-research-datasets/nq_open",
+        "FreedomIntelligence/PubMedVision-RL"
+      ],
+      "latency": 0.022005922000062128
+    },
+    "Hybrid": {
+      "ids": [
+        "super-dainiu/MedicalAgentsBench",
+        "TsinghuaC3I/MedXpertQA",
+        "MedRAG/textbooks",
+        "google-research-datasets/nq_open",
+        "openlifescienceai/medmcqa"
+      ],
+      "latency": 0.06535470699964208
+    },
+    "AgenticDS": {
+      "ids": [
+        "TsinghuaC3I/MedXpertQA",
+        "super-dainiu/MedicalAgentsBench"
+      ],
+      "latency": 11.53691428899947
+    }
+  }
+}

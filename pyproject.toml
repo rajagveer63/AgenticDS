@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agenticds"
+version = "0.1.0"
+description = "Agentic search over Hugging Face datasets"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "faiss-cpu",
+    "huggingface-hub>=0.34",
+    "networkx",
+    "numpy",
+    "openai>=1.0",
+    "pandas",
+    "pydantic>=2.0,<3",
+    "python-dotenv",
+    "rank-bm25",
+    "sentence-transformers",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+agenticds = "agenticds.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["agenticds*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

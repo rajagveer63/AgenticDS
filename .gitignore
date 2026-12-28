@@ -1,0 +1,17 @@
+# Secrets
+.env
+
+# Local files
+.venv/
+myenv/
+outputs/
+.gstack/
+
+# The original Colab notebook writes the old file layout
+notebooks/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
