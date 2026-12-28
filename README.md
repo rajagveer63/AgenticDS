@@ -69,6 +69,21 @@ AgenticDS beat hybrid search on all 10 queries. It beat BM25 on 9 and tied on 1.
 Every label and its reason is in [benchmarks/labels.csv](benchmarks/labels.csv). The scores and the
 agent's top 5 are in [docs/benchmark_results.json](docs/benchmark_results.json).
 
+## Web app
+
+```
+streamlit run app.py
+```
+
+![The AgenticDS web app](docs/images/app.png)
+
+- **Agent** checks the best matches against your request. It uses your LLM API.
+- **Fast search** is free and needs no API key, but it does not check its results.
+- **Show a saved example** and the **Benchmark** page also work without a key.
+
+Only your own computer can open the app. Add a login before you put it online, because anyone who
+can open it can spend your LLM credit.
+
 ## Setup
 
 You need Python 3.10 or newer and an API key for any OpenAI-compatible LLM.
@@ -95,6 +110,7 @@ The first search also downloads a small embedding model from Hugging Face.
 | Command | What it does | Needs the LLM |
 |---|---|---|
 | `python -m agenticds search "..." --top-k 5` | Finds and checks datasets | yes |
+| `streamlit run app.py` | Opens the web app | only in Agent mode |
 | `python -m agenticds benchmark --k 5` | Compares dense, BM25 and hybrid search | no |
 | `python -m agenticds benchmark --k 5 --agent` | Adds AgenticDS to the comparison | yes |
 | `python -m agenticds collect` | Replaces the dataset list with fresh metadata | no |
@@ -139,6 +155,7 @@ Set these in `.env`. All of them are optional except the API key and URL.
 ## Project layout
 
 ```
+app.py            web app
 agenticds/
   cli.py          commands
   config.py       settings

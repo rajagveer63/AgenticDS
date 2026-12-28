@@ -11,5 +11,8 @@ python-dotenv
 rank-bm25
 sentence-transformers
 
+# For the web app
+streamlit>=1.50
+
 # For running the tests
 pytest

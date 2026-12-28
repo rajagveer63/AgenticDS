@@ -1,0 +1,9 @@
+[server]
+# Only this computer can open the app, because Agent mode spends your LLM credit.
+address = "localhost"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#257de0"

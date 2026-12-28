@@ -14,5 +14,5 @@ jobs:
         with:
           python-version: "3.12"
       # The tests use stand-ins for the models, so torch and FAISS are not needed.
-      - run: pip install networkx numpy openai "pydantic>=2.0,<3" python-dotenv pytest
+      - run: pip install networkx numpy openai "pydantic>=2.0,<3" python-dotenv pytest streamlit
       - run: python -m pytest

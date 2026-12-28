@@ -39,10 +39,11 @@ class SearchPipeline:
         self.candidate_pool = candidate_pool
         self.min_accepted = min_accepted
 
-    def run(self, query: str, top_k: int = 10) -> dict:
+    def run(self, query: str, top_k: int = 10, on_step=lambda step, iteration: None) -> dict:
         """Search until enough datasets are accepted.
 
         status: "accepted" (enough found), "partial" (some found) or "no_match".
+        on_step is called with "plan", "retrieve" or "critique" as each step starts.
         """
         query = query.strip()
         if not query or top_k < 1:
@@ -57,15 +58,18 @@ class SearchPipeline:
         for iteration in range(1, self.max_iterations + 1):
             start = time.perf_counter()
             try:
+                on_step("plan", iteration)
                 new_plan = self.planner.run(query, plan, feedback)
                 queries = {q.lower() for q in new_plan.search_queries}
                 if queries <= searched:
                     logger.info("The Planner has no new queries")
                     break
+                on_step("retrieve", iteration)
                 execution = self.engineer.run(new_plan)
                 retrieval = self.executor.run(
                     new_plan, execution, limit=self.candidate_pool, exclude=judged.keys()
                 )
+                on_step("critique", iteration)
                 feedback = self.critic.run(query, new_plan, retrieval["candidates"])
             except (StructuredOutputError, OpenAIError):
                 if iteration == 1:
